@@ -1106,4 +1106,5 @@
   </project>
 
   <include name="snippets/lineage.xml" />
+  <include name="snippets/alpha.xml" />
 </manifest>
