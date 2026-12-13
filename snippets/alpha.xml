@@ -143,6 +143,7 @@
   <project name="packages_apps_SimpleSettingsConfig" path="packages/apps/SimpleSettingsConfig" remote="alpha-gitlab" />
   <project name="packages_apps_FlipFlap" path="packages/apps/FlipFlap" remote="alpha-gitlab" />
   <project name="packages_apps_GameSpace" path="packages/apps/GameSpace" remote="alpha-gitlab" />
+  <project name="packages_apps_LMOFreeform" path="packages/apps/LMOFreeform" remote="alpha-gitlab" />
 
   <!-- FaceUnlock -->
   <project name="packages_apps_FaceUnlock" path="packages/apps/FaceUnlock" remote="alpha-gitlab" />
