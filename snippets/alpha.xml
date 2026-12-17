@@ -55,6 +55,7 @@
   <remove-project name="LineageOS/android_packages_modules_IntentResolver" />
   <remove-project name="LineageOS/android_frameworks_av" />
   <remove-project name="LineageOS/android_frameworks_native" />
+  <remove-project name="LineageOS/android_frameworks_libs_systemui" />
   <!-- TvSettings needs lineage-sdk from 03bda3de6 ("Add advanced restart options"), which
        AlphaDroid folds into the platform. AlphaDroid ships no TV builds, so it stays here. -->
   <extend-project name="LineageOS/android_packages_apps_TvSettings"
@@ -68,6 +69,8 @@
 
   <!-- Platform -->
   <project name="frameworks_base" path="frameworks/base" remote="alpha-gitlab"
+           groups="pdk-cw-fs,pdk-fs,sysui-studio" />
+  <project name="frameworks_libs_systemui" path="frameworks/libs/systemui" remote="alpha-gitlab"
            groups="pdk-cw-fs,pdk-fs,sysui-studio" />
 
   <!-- alpha-17.0 here; the OPlus camera work is on alpha-17.0-aston, which device manifests pin. -->
