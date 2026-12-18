@@ -150,6 +150,11 @@
   <project name="packages_apps_GameSpace" path="packages/apps/GameSpace" remote="alpha-gitlab" />
   <project name="packages_apps_LMOFreeform" path="packages/apps/LMOFreeform" remote="alpha-gitlab" />
 
+  <!-- At a glance: QuickLook gathers what the home screen and lock screen show; OmniJaws
+       is its weather. -->
+  <project name="packages_services_QuickLook" path="packages/services/QuickLook" remote="alpha-gitlab" />
+  <project name="packages_services_OmniJaws" path="packages/services/OmniJaws" remote="alpha-gitlab" />
+
   <!-- FaceUnlock -->
   <project name="packages_apps_FaceUnlock" path="packages/apps/FaceUnlock" remote="alpha-gitlab" />
 
