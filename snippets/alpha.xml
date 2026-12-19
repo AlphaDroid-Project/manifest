@@ -60,11 +60,11 @@
   <remove-project name="LineageOS/android_frameworks_av" />
   <remove-project name="LineageOS/android_frameworks_native" />
   <remove-project name="LineageOS/android_frameworks_libs_systemui" />
-  <!-- TvSettings needs lineage-sdk from 03bda3de6 ("Add advanced restart options"), which
-       AlphaDroid folds into the platform. AlphaDroid ships no TV builds, so it stays here. -->
-  <extend-project name="LineageOS/android_packages_apps_TvSettings"
-                  revision="6c2ba228172ac8a87289782c886802d0363b33d5"
-                  upstream="refs/heads/lineage-24.0" />
+  <!-- AlphaDroid ships no TV builds, but Soong parses TvSettings for TvSystemUI and the ATV
+       libraries. LineageOS's fork needs its lineage-sdk library, which AlphaDroid folds into the
+       platform, so use AOSP's. -->
+  <remove-project name="LineageOS/android_packages_apps_TvSettings" />
+  <project path="packages/apps/TvSettings" name="platform/packages/apps/TvSettings" groups="pdk-fs,pdk-cw-tvc" remote="aosp" />
   <!-- Several sepolicy_vndr projects share this name, so remove this one by path. -->
   <remove-project name="LineageOS/android_device_qcom_sepolicy_vndr" path="device/qcom/sepolicy_vndr/sm8550" />
 
