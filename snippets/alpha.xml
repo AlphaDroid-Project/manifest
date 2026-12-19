@@ -1,6 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <manifest>
 
+  <include name="snippets/lineage-24.2-review.xml" />
+
   <remote  name="alpha"
            fetch="https://github.com/alphadroid-project/"
            sync-c="true"
