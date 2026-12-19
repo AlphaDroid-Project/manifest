@@ -259,10 +259,6 @@
   <!-- Forks with no lineage-24.2 branch carry their r2 fixes as open changes on their 24.0
        branch (Gerrit topic CP4A; three older lineage-24.2-topic fixes where CP4A has none).
        Pinned by path, since several of these repos are checked out once per SoC. -->
-  <extend-project name="LineageOS/android_hardware_lineage_compat"
-                  path="hardware/lineage/compat"
-                  revision="060a48bf3c95ba747cb526b34174e01fe7ee7fbc"
-                  upstream="refs/changes/38/522738/3" />
   <extend-project name="LineageOS/android_hardware_qcom_audio"
                   path="hardware/qcom-caf/sm8250/audio"
                   revision="3168e840a101cc1c829ea7e048e5f7fdb634ec51"
