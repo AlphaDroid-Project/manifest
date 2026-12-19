@@ -15,11 +15,13 @@
            sync-j="4"
            revision="refs/heads/alpha-17.0" />
 
+  <!-- GitLab carries the working branches. The GitHub and Codeberg trees, unchanged in 17.2,
+       stay on alpha-17.0 until 17.2 is released there. -->
   <remote  name="alpha-gitlab"
            fetch="https://gitlab.com/alphadroid-project"
            sync-c="true"
            sync-j="4"
-           revision="refs/heads/alpha-17.0" />
+           revision="refs/heads/alpha-17.2" />
 
   <remote  name="alpha-devices"
            fetch="https://github.com/alphadroid-devices"
@@ -75,7 +77,7 @@
   <project name="frameworks_libs_systemui" path="frameworks/libs/systemui" remote="alpha-gitlab"
            groups="pdk-cw-fs,pdk-fs,sysui-studio" />
 
-  <!-- alpha-17.0 here; the OPlus camera work is on alpha-17.0-aston, which device manifests pin. -->
+  <!-- alpha-17.2 here; the OPlus camera work is on alpha-17.2-aston, which device manifests pin. -->
   <project name="frameworks_av" path="frameworks/av" remote="alpha-gitlab" groups="pdk,sysui-studio" />
   <project name="frameworks_native" path="frameworks/native" remote="alpha-gitlab"
            groups="pdk,sysui-studio" />
@@ -99,7 +101,7 @@
   <project name="hardware_pixelworks_interfaces" path="hardware/pixelworks/interfaces" remote="alpha" />
 
   <project name="device_qcom_sepolicy_vndr" path="device/qcom/sepolicy_vndr/sm8550"
-           remote="alpha-gitlab" revision="refs/heads/alpha-17.0-caf-sm8550"
+           remote="alpha-gitlab" revision="refs/heads/alpha-17.2-caf-sm8550"
            groups="qcom,kailua-vendor" />
 
   <!-- Replaces vendor/lineage, removed above. -->
