@@ -102,6 +102,7 @@
                   revision="f83663c292fba76f01b9b67c63cffa8871d147f0"
                   upstream="refs/changes/51/522651/1" />
   <extend-project name="LineageOS/android_hardware_qcom_wlan"
+                  path="hardware/qcom/wlan"
                   revision="72bfff97f29b714d312554eea3f7aa2f6782cf5d"
                   upstream="refs/changes/53/517853/1" />
   <extend-project name="LineageOS/android_hardware_st_nfc"
