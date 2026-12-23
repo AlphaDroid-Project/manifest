@@ -220,8 +220,8 @@
                   revision="3fe2e2e695aea06f3db1f1e9a1aaef5d724b3acd"
                   upstream="refs/changes/71/517871/1" />
   <extend-project name="LineageOS/android_system_fs_fs_mgr"
-                  revision="c9abaa0a46adb0314b565583d317e92b2d788e5b"
-                  upstream="refs/changes/36/517836/1" />
+                  revision="431043fbfe0d6390f7cc0ceafbf200a332d9d092"
+                  upstream="refs/changes/64/523864/3" />
   <extend-project name="LineageOS/android_system_libziparchive"
                   revision="4403db0887778df9254c75f335499c9fa7bbf300"
                   upstream="refs/changes/72/517872/1" />
@@ -247,8 +247,8 @@
                   revision="142f86ab551d4a22b6be840e8140a8c1697b41dc"
                   upstream="refs/changes/51/520051/1" />
   <extend-project name="LineageOS/android_system_update_engine"
-                  revision="6c81f4262fd38770a717a9a01ad4def01d92184a"
-                  upstream="refs/changes/39/517839/1" />
+                  revision="04d0765e89552f58558af4e75013b6eca224839c"
+                  upstream="refs/changes/63/523863/2" />
   <extend-project name="LineageOS/android_system_vold"
                   revision="79405372caae9d789546fdc6be80af451d61c515"
                   upstream="refs/changes/20/520520/1" />
