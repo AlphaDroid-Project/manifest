@@ -63,7 +63,7 @@
   <!-- LineageOS's r2 libgui shims are two parallel open stacks (522738, 522034-522035);
        ours carries 522738 and 522034. -->
   <remove-project name="LineageOS/android_hardware_lineage_compat" />
-  <project name="hardware_lineage_compat" path="hardware/lineage/compat" remote="alpha-gitlab" />
+  <project name="hardware_lineage_compat" path="hardware/lineage/compat" remote="alpha-gitlab" revision="d442e1347c3f6eb33676d8154a38c9ca8388ec2c" upstream="refs/heads/alpha-17.2" />
   <!-- AlphaDroid ships no TV builds, but Soong parses TvSettings for TvSystemUI and the ATV
        libraries. LineageOS's fork needs its lineage-sdk library, which AlphaDroid folds into the
        platform, so use AOSP's. -->
@@ -73,20 +73,20 @@
   <remove-project name="LineageOS/android_device_qcom_sepolicy_vndr" path="device/qcom/sepolicy_vndr/sm8550" />
 
   <!-- Manifest (mirror) -->
-  <project name="manifest" path="manifest" remote="alpha" revision="alpha-17.0-gitlab" />
+  <project name="manifest" path="manifest" remote="alpha" revision="b76681f470cda3bcb738a71e531ff870cfe18f79" upstream="refs/heads/alpha-17.0-gitlab" />
 
   <!-- Platform -->
-  <project name="frameworks_base" path="frameworks/base" remote="alpha-gitlab"
+  <project name="frameworks_base" path="frameworks/base" remote="alpha-gitlab" revision="48edcae5509721749d008807236e2e5ef9192668" upstream="refs/heads/alpha-17.2"
            groups="pdk-cw-fs,pdk-fs,sysui-studio" />
-  <project name="frameworks_libs_systemui" path="frameworks/libs/systemui" remote="alpha-gitlab"
+  <project name="frameworks_libs_systemui" path="frameworks/libs/systemui" remote="alpha-gitlab" revision="6250730626c028607e3aa12fda06ff9ba92377eb" upstream="refs/heads/alpha-17.2"
            groups="pdk-cw-fs,pdk-fs,sysui-studio" />
 
   <!-- alpha-17.2 here; the OPlus camera work is on alpha-17.2-aston, which device manifests pin. -->
-  <project name="frameworks_av" path="frameworks/av" remote="alpha-gitlab" groups="pdk,sysui-studio" />
-  <project name="frameworks_native" path="frameworks/native" remote="alpha-gitlab"
+  <project name="frameworks_av" path="frameworks/av" remote="alpha-gitlab" revision="024b6bd8b7dff458e94e7b85a6c2cc93658658bc" upstream="refs/heads/alpha-17.2" groups="pdk,sysui-studio" />
+  <project name="frameworks_native" path="frameworks/native" remote="alpha-gitlab" revision="f452c39c70441d754d6585729f6aa2a46e408d50" upstream="refs/heads/alpha-17.2"
            groups="pdk,sysui-studio" />
 
-  <project name="build_make" path="build/make" remote="alpha-gitlab" groups="pdk,sysui-studio">
+  <project name="build_make" path="build/make" remote="alpha-gitlab" revision="6cf0663134c8755af64b16c95344aae482c355f3" upstream="refs/heads/alpha-17.2" groups="pdk,sysui-studio">
     <linkfile src="CleanSpec.mk" dest="build/CleanSpec.mk" />
     <linkfile src="buildspec.mk.default" dest="build/buildspec.mk.default" />
     <linkfile src="core" dest="build/core" />
@@ -95,27 +95,27 @@
     <linkfile src="tools" dest="build/tools" />
   </project>
 
-  <project name="build_soong" path="build/soong" remote="alpha-gitlab"
+  <project name="build_soong" path="build/soong" remote="alpha-gitlab" revision="be1bd57f96cd0b02187819716e860622d3b0de84" upstream="refs/heads/alpha-17.2"
            groups="pdk,tradefed,sysui-studio" />
 
-  <project name="system_core" path="system/core" remote="alpha-gitlab" groups="pdk" />
+  <project name="system_core" path="system/core" remote="alpha-gitlab" revision="67b882e8fbb8be2b0c44cfc4e04f122a619bc134" upstream="refs/heads/alpha-17.2" groups="pdk" />
 
-  <project name="bootable_recovery" path="bootable/recovery" remote="alpha-gitlab" groups="pdk" />
+  <project name="bootable_recovery" path="bootable/recovery" remote="alpha-gitlab" revision="05226ed7d6afe785d08c5c5f2cdcd01a88323227" upstream="refs/heads/alpha-17.2" groups="pdk" />
 
-  <project name="hardware_pixelworks_interfaces" path="hardware/pixelworks/interfaces" remote="alpha" />
+  <project name="hardware_pixelworks_interfaces" path="hardware/pixelworks/interfaces" remote="alpha" revision="462ccb7db689de0a92cafdde5efb3c81fa617448" upstream="refs/heads/alpha-17.0" />
 
   <project name="device_qcom_sepolicy_vndr" path="device/qcom/sepolicy_vndr/sm8550"
-           remote="alpha-gitlab" revision="refs/heads/alpha-17.2-caf-sm8550"
+           remote="alpha-gitlab" revision="aa9378c20838b6b2ca670f91f0a60b6eb8a2cb64" upstream="refs/heads/alpha-17.2-caf-sm8550"
            groups="qcom,kailua-vendor" />
 
   <!-- Replaces vendor/lineage, removed above. -->
-  <project name="vendor_alpha" path="vendor/alpha" remote="alpha-gitlab" />
+  <project name="vendor_alpha" path="vendor/alpha" remote="alpha-gitlab" revision="50413d74a9898a281b459b6fc7f575c400a6e24b" upstream="refs/heads/alpha-17.2" />
 
   <!-- Axion's platform libraries, such as ax_compose, which device apps link. -->
-  <project name="axion-sdk" path="axion-sdk" remote="alpha-gitlab" />
+  <project name="axion-sdk" path="axion-sdk" remote="alpha-gitlab" revision="05d4d02b7f35d60f10e25c7fbe4871cca7e4de7f" upstream="refs/heads/alpha-17.2" />
 
   <!-- Linkfiled back onto device/lineage/sepolicy so the LOS *.mk paths still resolve. -->
-  <project name="device_alpha_sepolicy" path="device/alpha/sepolicy" remote="alpha-gitlab">
+  <project name="device_alpha_sepolicy" path="device/alpha/sepolicy" remote="alpha-gitlab" revision="4c58718963c6dcc607b8498523a6a177a604db96" upstream="refs/heads/alpha-17.2">
     <linkfile src="common/sepolicy.mk" dest="device/lineage/sepolicy/common/sepolicy.mk" />
     <linkfile src="qcom/sepolicy.mk" dest="device/lineage/sepolicy/qcom/sepolicy.mk" />
     <linkfile src="libperfmgr/sepolicy.mk" dest="device/lineage/sepolicy/libperfmgr/sepolicy.mk" />
@@ -124,52 +124,52 @@
   </project>
 
   <!-- Apps -->
-  <project name="packages_apps_AlphaSettings" path="packages/apps/AlphaSettings" remote="alpha-gitlab" />
-  <project name="packages_apps_AlphaVisuals" path="packages/apps/AlphaVisuals" remote="alpha-gitlab" />
-  <project name="packages_apps_Backgrounds" path="packages/apps/Backgrounds" remote="alpha-gitlab" />
-  <project name="packages_apps_Settings" path="packages/apps/Settings" remote="alpha-gitlab"
+  <project name="packages_apps_AlphaSettings" path="packages/apps/AlphaSettings" remote="alpha-gitlab" revision="1ea5079df7f0ab6b3648c358f9726b54389a22e6" upstream="refs/heads/alpha-17.2" />
+  <project name="packages_apps_AlphaVisuals" path="packages/apps/AlphaVisuals" remote="alpha-gitlab" revision="53e27a86f7e11f887619fdf7871963abd68301eb" upstream="refs/heads/alpha-17.2" />
+  <project name="packages_apps_Backgrounds" path="packages/apps/Backgrounds" remote="alpha-gitlab" revision="a757a694b55d9a8398f825e4d8ad7ef1b9e2165d" upstream="refs/heads/alpha-17.2" />
+  <project name="packages_apps_Settings" path="packages/apps/Settings" remote="alpha-gitlab" revision="668ddd3bda36dbd39f4d5735eab483993846b66c" upstream="refs/heads/alpha-17.2"
            groups="pdk-fs,pdk-cw-tvc,sysui-studio" />
-  <project name="packages_apps_Launcher3" path="packages/apps/Launcher3" remote="alpha-gitlab"
+  <project name="packages_apps_Launcher3" path="packages/apps/Launcher3" remote="alpha-gitlab" revision="6b45c2784051e0d66f09e9ac493362b441814e51" upstream="refs/heads/alpha-17.2"
            groups="pdk-fs,sysui-studio,pdk-cw-tvc" />
-  <project name="packages_apps_SetupWizard" path="packages/apps/SetupWizard" remote="alpha-gitlab" />
-  <project name="packages_apps_Updater" path="packages/apps/Updater" remote="alpha-gitlab" />
+  <project name="packages_apps_SetupWizard" path="packages/apps/SetupWizard" remote="alpha-gitlab" revision="f2511e0e5eb6c8b9761dcb909b3ae30f4f0a096d" upstream="refs/heads/alpha-17.2" />
+  <project name="packages_apps_Updater" path="packages/apps/Updater" remote="alpha-gitlab" revision="882f2040ceedc5125f8181d07111c723cdf329f0" upstream="refs/heads/alpha-17.2" />
   <!-- Quick Tap; vendor/alpha adds it when a device sets TARGET_SUPPORTS_QUICK_TAP. -->
-  <project name="packages_apps_ColumbusService" path="packages/apps/ColumbusService" remote="alpha-gitlab" />
+  <project name="packages_apps_ColumbusService" path="packages/apps/ColumbusService" remote="alpha-gitlab" revision="b2c6615f9145a550b58f7b355aaa9841a5ab054f" upstream="refs/heads/alpha-17.2" />
 
   <!-- SettingsLib's apps outside Settings: each declares the AlphaStyle overlayable that the
        object styles' overlays on it name. -->
   <project name="packages_apps_CellBroadcastReceiver" path="packages/apps/CellBroadcastReceiver"
-           remote="alpha-gitlab" groups="pdk-cw-fs,pdk-fs" />
+           remote="alpha-gitlab" revision="dadeac01184b1f9130370114e49e555ce1c416f5" upstream="refs/heads/alpha-17.2" groups="pdk-cw-fs,pdk-fs" />
   <project name="packages_modules_Permission" path="packages/modules/Permission"
-           remote="alpha-gitlab" groups="pdk-cw-fs,pdk-fs" />
+           remote="alpha-gitlab" revision="91f8960c3e24faa049bb49ff5e1b3f6fce021980" upstream="refs/heads/alpha-17.2" groups="pdk-cw-fs,pdk-fs" />
   <project name="packages_providers_MediaProvider" path="packages/providers/MediaProvider"
-           remote="alpha-gitlab" groups="pdk-cw-fs,pdk-fs,sysui-studio" />
+           remote="alpha-gitlab" revision="f9971b63a42c499ca4d08c45858ebd9dd2d31a2f" upstream="refs/heads/alpha-17.2" groups="pdk-cw-fs,pdk-fs,sysui-studio" />
   <project name="packages_apps_SettingsIntelligence" path="packages/apps/SettingsIntelligence"
-           remote="alpha-gitlab" groups="pdk-fs" />
+           remote="alpha-gitlab" revision="1d596cc68c2472386cdbc34f6be7c218d13fe0a1" upstream="refs/heads/alpha-17.2" groups="pdk-fs" />
   <!-- The share sheet, which declares the AlphaStyle overlayable for the styles' overlays. -->
   <project name="packages_modules_IntentResolver" path="packages/modules/IntentResolver"
-           remote="alpha-gitlab" groups="pdk,sysui-studio" />
+           remote="alpha-gitlab" revision="52491cd0d68f48a6efa3eac63c8c9546908fb69c" upstream="refs/heads/alpha-17.2" groups="pdk,sysui-studio" />
 
   <!-- createjson.py reads vendor/OTA/<device>.json at build time for the static device fields
        (oem, dt, common-dt, kernel, support links). -->
-  <project name="OTA" path="vendor/OTA" remote="alpha-devices" revision="refs/heads/main" />
-  <project name="packages_apps_SimpleSettingsConfig" path="packages/apps/SimpleSettingsConfig" remote="alpha-gitlab" />
-  <project name="packages_apps_FlipFlap" path="packages/apps/FlipFlap" remote="alpha-gitlab" />
-  <project name="packages_apps_GameSpace" path="packages/apps/GameSpace" remote="alpha-gitlab" />
-  <project name="packages_apps_LMOFreeform" path="packages/apps/LMOFreeform" remote="alpha-gitlab" />
+  <project name="OTA" path="vendor/OTA" remote="alpha-devices" revision="15a5a7a1881f6bb7fa29f7c1e5c61164660f21ee" upstream="refs/heads/main" />
+  <project name="packages_apps_SimpleSettingsConfig" path="packages/apps/SimpleSettingsConfig" remote="alpha-gitlab" revision="d9a872ed33466c7800bdfc49b59d703246d5aa6b" upstream="refs/heads/alpha-17.2" />
+  <project name="packages_apps_FlipFlap" path="packages/apps/FlipFlap" remote="alpha-gitlab" revision="013da0d975ee7f3754940cffa9ea0c3c0e9cab45" upstream="refs/heads/alpha-17.2" />
+  <project name="packages_apps_GameSpace" path="packages/apps/GameSpace" remote="alpha-gitlab" revision="9f32d6d9907ba17f48986d32e761fc6ac5a575ac" upstream="refs/heads/alpha-17.2" />
+  <project name="packages_apps_LMOFreeform" path="packages/apps/LMOFreeform" remote="alpha-gitlab" revision="4133160cf977694eda005144d082b597d0cc77bb" upstream="refs/heads/alpha-17.2" />
 
   <!-- At a glance: QuickLook gathers what the home screen and lock screen show; OmniJaws
        is its weather. -->
-  <project name="packages_services_QuickLook" path="packages/services/QuickLook" remote="alpha-gitlab" />
-  <project name="packages_services_OmniJaws" path="packages/services/OmniJaws" remote="alpha-gitlab" />
+  <project name="packages_services_QuickLook" path="packages/services/QuickLook" remote="alpha-gitlab" revision="f1e0a0d0e758c4c5d0adca35f3a8df87b19e1780" upstream="refs/heads/alpha-17.2" />
+  <project name="packages_services_OmniJaws" path="packages/services/OmniJaws" remote="alpha-gitlab" revision="41400f07b1119f5538b5aefa6ebea275f55b323a" upstream="refs/heads/alpha-17.2" />
 
   <!-- FaceUnlock -->
-  <project name="packages_apps_FaceUnlock" path="packages/apps/FaceUnlock" remote="alpha-gitlab" />
+  <project name="packages_apps_FaceUnlock" path="packages/apps/FaceUnlock" remote="alpha-gitlab" revision="781565dc944f347181ec909e461f15e930e99978" upstream="refs/heads/alpha-17.2" />
 
   <!-- GApps (TARGET_BUILD_PACKAGE=3) -->
-  <project name="vendor_pixel_gms-17.2" path="vendor/pixel/gms" remote="alpha-gitlab" />
-  <project name="vendor_pixel_launcher" path="vendor/pixel/launcher" remote="alpha-gitlab" />
-  <project name="vendor_pixel_sounds" path="vendor/pixel/sounds" remote="alpha-gitlab" />
-  <project name="vendor_pixel_themepicker" path="vendor/pixel/themepicker" remote="alpha-gitlab" />
+  <project name="vendor_pixel_gms-17.2" path="vendor/pixel/gms" remote="alpha-gitlab" revision="d30bb7abfb9920957a195b8678d6e79cbc86b4a6" upstream="refs/heads/alpha-17.2" />
+  <project name="vendor_pixel_launcher" path="vendor/pixel/launcher" remote="alpha-gitlab" revision="f168f43e5a36fef38fa444f6ac5f1d452cafd4a3" upstream="refs/heads/alpha-17.2" />
+  <project name="vendor_pixel_sounds" path="vendor/pixel/sounds" remote="alpha-gitlab" revision="3d871db7eb979e32f56e6bab8e5402416b972097" upstream="refs/heads/alpha-17.2" />
+  <project name="vendor_pixel_themepicker" path="vendor/pixel/themepicker" remote="alpha-gitlab" revision="65be348df1b954cac201898a072b22ef78117393" upstream="refs/heads/alpha-17.2" />
 
 </manifest>
